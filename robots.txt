@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://vpn-dlya-igr.com/sitemap.xml
